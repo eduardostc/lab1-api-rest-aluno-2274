@@ -8,7 +8,7 @@ def test_aluno_id_quatro_digitos():
 def test_health_ok():
     client = app.test_client()
     resp = client.get("/health")
-    assert resp.status_code == 999
+    assert resp.status_code == 200
     data = resp.get_json()
     assert data["status"] == "ok"
     assert data["servico"] == "api-rest-aluno-2274"
